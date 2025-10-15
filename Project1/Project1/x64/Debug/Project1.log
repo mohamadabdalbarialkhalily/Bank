@@ -1,0 +1,30 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(514,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (Project1.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Source.cpp
+C:\Users\Dell\Desktop\E\Project1\Project1\clsString.h(39,1): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsString.h(44,1): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsString.h(56,1): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsString.h(193,1): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsString.h(324,1): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsString.h(372,1): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsUtil.h(64,1): warning C4102: 'defualt': unreferenced label
+C:\Users\Dell\Desktop\E\Project1\Project1\clsBankClient.h(31,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsBankClient.h(385,16): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsBankClient.h(391,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsBankClient.h(403,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsAddNewClientScreen.h(23,63): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+          with
+          [
+              T=double
+          ]
+C:\Users\Dell\Desktop\E\Project1\Project1\clsUpdateClientScreen.h(36,63): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+          with
+          [
+              T=double
+          ]
+C:\Users\Dell\Desktop\E\Project1\Project1\clsTotalBalancesScreen.h(41,75): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsCurrency.h(26,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsUpdateRateScreen.h(47,25): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Dell\Desktop\E\Project1\Project1\clsBankClient.h(331): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\Dell\Desktop\E\Project1\Project1\clsUser.h(215): warning C4715: 'clsUser::Save': not all control paths return a value
+C:\Users\Dell\Desktop\E\Project1\Project1\clsFindCurrencyScreen.h(19): warning C4715: 'clsFindCurrencyScreen::_IsExist': not all control paths return a value
+  Project1.vcxproj -> C:\Users\Dell\Desktop\E\Project1\x64\Debug\Bank Project.exe
