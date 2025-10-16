@@ -22,7 +22,7 @@ This solution contains two separate projects:
 1️⃣ Bank Project
 Requires username and password to access.
 
-Username: Mohamad
+Username: User6
 
 Password: 1234
 
